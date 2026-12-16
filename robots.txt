@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dctelecom14-debug.github.io/radarsmartbr/sitemap.xml
